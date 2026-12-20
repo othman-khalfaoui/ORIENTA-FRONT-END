@@ -2,6 +2,24 @@
 
 Orienta is a career-orientation platform that helps students discover study specialties that match their interests. Users complete a RIASEC interest assessment, receive personalized specialty recommendations, and follow gamified learning paths with XP, levels and badges. This repository contains the web client, a single-page application built with React and Vite that consumes the Orienta REST API.
 
+## Screenshots
+
+### Landing page
+
+![Landing page](docs/screenshots/landing.png)
+
+### Dashboard
+
+![Dashboard](docs/screenshots/dashboard.png)
+
+### Career recommendations
+
+![Career recommendations](docs/screenshots/recommendations.png)
+
+### Specialties catalog
+
+![Specialties catalog](docs/screenshots/specialties.png)
+
 ## Tech stack
 
 - **React 19**
